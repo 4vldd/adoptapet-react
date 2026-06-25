@@ -9,4 +9,4 @@ PROMPT 3.1: crea un componente FiltroEspecie basico con botones para elegir entr
 
 PROMPT 3.2: actualiza App.jsx usando useState para la especie seleccionada y un buscador por nombre que sea un input controlado. antes de mandar la lista a ListaMascotas, filtra por ambos criterios. limpia el texto de busqueda con trim y limita su tamaño. si no hay resultados, muestra el mensaje 'No hay mascotas que coincidan'
 
-PROMPT 4: 
+PROMPT 4: muestrame el codigo completo de mi App.jsx actual agregando un contador arriba de la lista que sume y muestre cuantas mascotas tienen la propiedad 'adopcionUrgente' en true usando un filter simple
