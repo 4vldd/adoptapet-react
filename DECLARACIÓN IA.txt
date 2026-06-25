@@ -1,0 +1,4 @@
+PROMPT 1: porfavor creame el componente MascotaCard. tiene que recibir por props: nombre, raza, edad, especie, descripcion, caracteristicas. muestralo ordenado en un div simple. dale un estilo basico que cambie el color de fondo o le ponga una etiqueta segun la especie (Perro, Gato, Otro). obligatorio por seguridad y rubrica: usa PropTypes para validar las props, ponle defaultProps, muestra el texto como contenido JSX normal sin usar dangerouslySetInnerHTML y no metas claves ni datos sensibles.
+
+
+PROMPT 2: 
