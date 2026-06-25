@@ -1,4 +1,6 @@
 PROMPT 1: porfavor creame el componente MascotaCard. tiene que recibir por props: nombre, raza, edad, especie, descripcion, caracteristicas. muestralo ordenado en un div simple. dale un estilo basico que cambie el color de fondo o le ponga una etiqueta segun la especie (Perro, Gato, Otro). obligatorio por seguridad y rubrica: usa PropTypes para validar las props, ponle defaultProps, muestra el texto como contenido JSX normal sin usar dangerouslySetInnerHTML y no metas claves ni datos sensibles.
 
 
-PROMPT 2: 
+PROMPT 2.1: crea el componente ListaMascotas que reciba por props el array de mascotas. usa .map() para recorrerlo y mostrar un componente MascotaCard por cada una pasandole sus datos como props. usa el id de la mascota como key.
+
+PROMPT 2.2: 
