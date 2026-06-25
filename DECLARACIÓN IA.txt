@@ -3,4 +3,10 @@ PROMPT 1: porfavor creame el componente MascotaCard. tiene que recibir por props
 
 PROMPT 2.1: crea el componente ListaMascotas que reciba por props el array de mascotas. usa .map() para recorrerlo y mostrar un componente MascotaCard por cada una pasandole sus datos como props. usa el id de la mascota como key.
 
-PROMPT 2.2: 
+PROMPT 2.2: actualizame el App.jsx para que importe los datos de las mascotas y renderice el componente ListaMascotas pasandole el array completo
+
+PROMPT 3.1: crea un componente FiltroEspecie basico con botones para elegir entre: Todas, Perro, Gato, Otro. que reciba por prop la funcion para setear el filtro.
+
+PROMPT 3.2: actualiza App.jsx usando useState para la especie seleccionada y un buscador por nombre que sea un input controlado. antes de mandar la lista a ListaMascotas, filtra por ambos criterios. limpia el texto de busqueda con trim y limita su tamaño. si no hay resultados, muestra el mensaje 'No hay mascotas que coincidan'
+
+PROMPT 4
