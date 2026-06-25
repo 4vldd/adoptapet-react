@@ -1,0 +1,15 @@
+.mascota-card {
+  padding: 10px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.mascota-card.urgente {
+  border-color: red;
+}
+
+.urgente-texto {
+  color: red;
+  font-weight: bold;
+}

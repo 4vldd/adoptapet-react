@@ -1,28 +1,28 @@
 import React from 'react';
 import PropTypes from 'prop-types';
-import './MascotaCard.css'; // Archivo CSS para estilos básicos
+import './MascotaCard.css'; 
 
-const MascotaCard = ({ nombre, raza, edad, especie, descripcion, caracteristicas }) => {
-    // Función para determinar el estilo según la especie
+const MascotaCard = ({ nombre, raza, edad, especie, descripcion, caracteristicas, adopcionUrgente }) => {
     const getCardClass = (especie) => {
         switch (especie.toLowerCase()) {
-            case 'perro':
-                return 'mascota-card perro';
-            case 'gato':
-                return 'mascota-card gato';
-            default:
-                return 'mascota-card otro';
+            case 'perro': return 'mascota-card perro';
+            case 'gato': return 'mascota-card gato';
+            default: return 'mascota-card otro';
         }
     };
 
     return (
-        <div className={getCardClass(especie)}>
+        <div 
+            className={getCardClass(especie)} 
+            style={adopcionUrgente ? { border: '3px solid red', padding: '10px', position: 'relative' } : {}}
+        >
+            {adopcionUrgente && <span style={{ color: 'red', fontWeight: 'bold', display: 'block' }}>🚨 URGENTE</span>}
             <h2>{nombre}</h2>
             <p><strong>Raza:</strong> {raza}</p>
-            <p><strong>Edad:</strong> {edad}</p>
+            <p><strong>Edad:</strong> {edad} años</p>
             <p><strong>Especie:</strong> {especie}</p>
             <p><strong>Descripción:</strong> {descripcion}</p>
-            <p><strong>Características:</strong> {caracteristicas}</p>
+            <p><strong>Características:</strong> {caracteristicas.join(', ')}</p>
         </div>
     );
 };
@@ -30,19 +30,15 @@ const MascotaCard = ({ nombre, raza, edad, especie, descripcion, caracteristicas
 MascotaCard.propTypes = {
     nombre: PropTypes.string.isRequired,
     raza: PropTypes.string.isRequired,
-    edad: PropTypes.string.isRequired,
+    edad: PropTypes.number.isRequired,
     especie: PropTypes.string.isRequired,
     descripcion: PropTypes.string.isRequired,
-    caracteristicas: PropTypes.string.isRequired,
+    caracteristicas: PropTypes.arrayOf(PropTypes.string).isRequired,
+    adopcionUrgente: PropTypes.bool
 };
 
 MascotaCard.defaultProps = {
-    nombre: 'Nombre desconocido',
-    raza: 'Raza desconocida',
-    edad: 'Edad desconocida',
-    especie: 'Otro',
-    descripcion: 'Sin descripción',
-    caracteristicas: 'Sin características',
+    adopcionUrgente: false
 };
 
 export default MascotaCard;
